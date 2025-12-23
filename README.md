@@ -25,4 +25,4 @@ It converts numbers between Decimal, Binary, Octal, and Hexadecimal systems.
    ./conversion
 
 ## Author
-Your Name
+Niyati Agarwal
